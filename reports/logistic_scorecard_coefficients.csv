@@ -1,0 +1,11 @@
+feature,coefficient
+open_credit_lines_woe,0.01875194749622862
+monthly_income_woe,-0.09520673294948208
+dependents_woe,-0.20597503725608535
+late_60_89_count_woe,-0.38286151821628084
+age_woe,-0.3948834740920275
+real_estate_loans_woe,-0.5139852333997282
+late_30_59_count_woe,-0.5209325833172178
+late_90_plus_count_woe,-0.5290045392122205
+revolving_utilization_woe,-0.6176872387268759
+debt_ratio_woe,-0.8073923295664643

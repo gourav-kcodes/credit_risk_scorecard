@@ -1,0 +1,4 @@
+delinquency_history_group,n_applicants,n_defaults,default_rate_pct,lift_vs_portfolio_avg
+3+ late events,7134,3214,45.05,6.72
+1-2 late events,23173,3536,15.26,2.28
+no prior delinquency,119083,3259,2.74,0.41

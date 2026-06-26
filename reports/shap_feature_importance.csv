@@ -1,0 +1,11 @@
+feature,mean_abs_shap
+revolving_utilization,0.85873646
+late_30_59_count,0.3699423
+late_90_plus_count,0.31723747
+age,0.24220063
+late_60_89_count,0.17975147
+open_credit_lines,0.17413253
+debt_ratio,0.123495884
+real_estate_loans,0.09890355
+monthly_income,0.09118327
+dependents,0.019457072

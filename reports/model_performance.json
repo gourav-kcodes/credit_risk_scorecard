@@ -1,0 +1,12 @@
+{
+  "logistic_regression_woe": {
+    "auc_roc": 0.8584,
+    "gini": 0.7169,
+    "ks_statistic": 0.5651
+  },
+  "xgboost": {
+    "auc_roc": 0.8681,
+    "gini": 0.7362,
+    "ks_statistic": 0.5888
+  }
+}

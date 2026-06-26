@@ -1,0 +1,11 @@
+feature,information_value,n_bins,strength
+revolving_utilization,1.117955485808134,10,check for leakage
+late_90_plus_count,0.8790131288056333,4,check for leakage
+late_30_59_count,0.753409282501059,4,check for leakage
+late_60_89_count,0.599045923929088,3,check for leakage
+age,0.25811622304299653,10,medium
+debt_ratio,0.07350628421160618,10,weak
+monthly_income,0.0721667479065043,10,weak
+open_credit_lines,0.07088868930856873,10,weak
+real_estate_loans,0.056898362980013675,4,weak
+dependents,0.03327620545844586,4,weak

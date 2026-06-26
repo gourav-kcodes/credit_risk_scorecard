@@ -1,0 +1,6 @@
+income_quintile,n_applicants,n_defaults,default_rate_pct
+Q1 (lowest),29908,2847,9.52
+Q2,29849,2170,7.27
+Q3,30194,1875,6.21
+Q4,29561,1733,5.86
+Q5 (highest),29878,1384,4.63

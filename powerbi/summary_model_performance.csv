@@ -1,0 +1,7 @@
+model,metric,value
+logistic_regression_woe,auc_roc,0.8584
+logistic_regression_woe,gini,0.7169
+logistic_regression_woe,ks_statistic,0.5651
+xgboost,auc_roc,0.8681
+xgboost,gini,0.7362
+xgboost,ks_statistic,0.5888

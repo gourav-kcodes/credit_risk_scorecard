@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+.DS_Store
+*.egg-info/
+.venv/
+venv/
+
+# Regenerable build artifacts -- run the src/ scripts to recreate these
+# locally rather than committing them. Kept out of git to keep the repo
+# lean; included in the local working copy for convenience.
+data/processed/credit_risk.db
+data/processed/test_predictions.csv
+reports/*.joblib

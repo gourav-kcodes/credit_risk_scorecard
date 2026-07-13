@@ -184,6 +184,8 @@ visuals/slicers/DAX measures rather than just recreating static charts —
 plus the same pre-aggregated summary tables shown in the HTML dashboard.
 See `powerbi/README.md` for import steps and suggested visuals.
 
+A formal model validation note (MRM-style, 5 pages) is in `reports/model_validation_note.docx`.
+
 ## Limitations
 
 - **Dataset age and scope**: this is a 2011 US consumer-lending dataset,

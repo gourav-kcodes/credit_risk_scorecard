@@ -19,7 +19,7 @@ python src/export_powerbi_tables.py
 | `summary_default_rate_by_income.csv` | 5 | Bar chart - default rate by income quintile |
 | `summary_risk_segments_age_utilization.csv` | 18 | Table/matrix - ranked risk segments |
 | `summary_default_rate_by_delinquency_history.csv` | 3 | Bar chart - the delinquency-history finding |
-| `summary_model_performance.csv` | 6 (long format) | Clustered bar - model comparison (model × metric × value) |
+| `summary_model_performance.csv` | 6 | Clustered bar - model comparison (model × metric × value) |
 | `summary_shap_feature_importance.csv` | 10 | Horizontal bar - feature importance |
 
 ## Importing

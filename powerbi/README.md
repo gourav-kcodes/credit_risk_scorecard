@@ -24,21 +24,21 @@ python src/export_powerbi_tables.py
 
 ## Importing
 
-1. Power BI Desktop → **Get Data → Text/CSV** → select a file → **Load**.
+1. Power BI Desktop → Get Data → Text/CSV → select a file → Load.
    Repeat for each file you want (or load all of them — they're small
    except the fact table).
 2. Power BI will auto-detect types. Worth checking manually:
-   - `default_flag` → should load as a **Whole Number**, not text.
-   - `*_pct`, `xgb_score`, `value` columns → **Decimal Number**.
+   - `default_flag` → should load as a Whole Number, not text.
+   - `*_pct`, `xgb_score`, `value` columns → Decimal Number.
    - Everything ending in `_bracket`, `_quintile`, `_bucket`, `_group`,
-     `_band`, `_label`, `_split` → **Text** (these are categorical, even
-     though some sort alphabetically in a misleading order — see below).
-3. **Fix category sort order** (age_bracket, income_quintile, risk_band
+     `_band`, `_label`, `_split` → Text (these are categorical, even
+     though some sort alphabetically in a misleading order - see below).
+3. Fix category sort order (age_bracket, income_quintile, risk_band
    etc. will sort alphabetically by default, e.g. "18-29" before "70+"
    is fine, but "Q1" through "Q5" will sort fine too - the one that
    will sort wrong is `utilization_bucket`, since "high" < "low" <
-   "medium" alphabetically). In Power BI: select the column → **Column
-   tools → Sort by column** → create a small index table or use
+   "medium" alphabetically). In Power BI: select the column → Column
+   tools → Sort by column → create a small index table or use
    `risk_rank`/a manual rank column as the sort key.
 
 ## Suggested visuals
@@ -48,7 +48,7 @@ python src/export_powerbi_tables.py
 - **Clustered bar**: `summary_default_rate_by_income.csv`, x = `income_quintile`, y = `default_rate_pct`
 - **Matrix**: `summary_risk_segments_age_utilization.csv`, rows = `age_bracket`, columns = `utilization_bucket`, values = `default_rate_pct`
 - **Clustered bar**: `summary_model_performance.csv`, x = `metric`, y = `value`, legend = `model`
-- **Slicers on the fact table**: `age_bracket`, `income_quintile`, `utilization_bucket`, `delinquency_history_group`, `risk_band`, `data_split` — drop any of these as a slicer and every other visual built from the fact table filters live.
+- **Slicers on the fact table**: `age_bracket`, `income_quintile`, `utilization_bucket`, `delinquency_history_group`, `risk_band`, `data_split` - drop any of these as a slicer and every other visual built from the fact table filters live.
 
 ## Honest caveat on `xgb_score`
 

@@ -3,8 +3,7 @@ data_cleaning.py
 -----------------
 Cleans the raw "Give Me Some Credit" loan-applicant dataset.
 
-Known data-quality issues in this dataset (documented in the analysis,
-not silently patched):
+Known data-quality issues in this dataset:
 
 1. 609 exact duplicate rows.
 2. 1 record with age == 0 (impossible for a loan applicant).
@@ -19,7 +18,7 @@ not silently patched):
    certainly data errors for a ratio that should sit roughly in [0, 2].
 
 Each issue is handled explicitly below with a comment on the choice made
-and why, rather than dropping rows silently.
+and why.
 """
 import numpy as np
 import pandas as pd
@@ -82,7 +81,7 @@ def clean(df: pd.DataFrame) -> pd.DataFrame:
     df["monthly_income"] = df["monthly_income"].fillna(df["monthly_income"].median())
 
     # 5. NumberOfDependents: missing is plausibly "0 dependents reported"
-    #    more often than a true unknown — impute with 0 and flag it so the
+    #    more often than a true unknown - impute with 0 and flag it so the
     #    model can still learn from "was this reported at all".
     df["dependents_missing_flag"] = df["dependents"].isna().astype(int)
     df["dependents"] = df["dependents"].fillna(0)

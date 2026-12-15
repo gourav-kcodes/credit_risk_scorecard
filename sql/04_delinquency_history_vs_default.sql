@@ -1,4 +1,3 @@
--- 04_delinquency_history_vs_default.sql
 -- Question: How strongly does *any* prior delinquency (30-59, 60-89, or
 -- 90+ days late) predict eventual serious default? This is the single
 -- strongest signal in most credit scorecards, so it's worth quantifying

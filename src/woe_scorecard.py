@@ -1,6 +1,4 @@
 """
-woe_scorecard.py
------------------
 Weight of Evidence (WOE) / Information Value (IV) binning — the standard
 feature-engineering technique used to build interpretable credit
 scorecards at banks, as an alternative/companion to raw features fed

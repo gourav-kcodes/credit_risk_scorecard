@@ -1,4 +1,3 @@
--- 05_portfolio_summary_kpis.sql
 -- Single-row portfolio health summary — the kind of top-line KPI block
 -- that would sit at the top of a Power BI / Tableau dashboard.
 

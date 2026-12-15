@@ -1,4 +1,3 @@
--- 02_default_rate_by_income_quintile.sql
 -- Question: Is default risk concentrated in lower-income segments?
 -- Uses the NTILE window function to split applicants into 5 equal-sized
 -- income groups, then a second pass aggregates default rate per group.

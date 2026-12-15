@@ -1,4 +1,3 @@
--- 03_highest_risk_segments_ranked.sql
 -- Question: Which (age bracket x utilization bucket) segments carry the
 -- highest default rate, among segments large enough to be meaningful?
 -- Demonstrates: CTE chaining + RANK() window function for ranking.

@@ -1,6 +1,4 @@
 """
-export_powerbi_tables.py
---------------------------
 Rebuilds every number shown in dashboard/credit_risk_dashboard.html as
 flat, Power-BI-ready CSVs -- plus a full row-level fact table so the
 data can actually be sliced/filtered live in Power BI rather than just

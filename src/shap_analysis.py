@@ -1,14 +1,6 @@
 """
-shap_analysis.py
-------------------
 SHAP (SHapley Additive exPlanations) values for the XGBoost model.
 
-Why this matters for a credit risk project specifically: regulated
-lenders can't deploy a model they can't explain to a regulator or to a
-declined applicant. SHAP doesn't make XGBoost as interpretable as the
-logistic scorecard, but it does let you answer "why was this specific
-applicant scored as high risk?" -- which the scorecard's WOE coefficients
-already answer more directly, but XGBoost can't otherwise answer at all.
 """
 import joblib
 import matplotlib

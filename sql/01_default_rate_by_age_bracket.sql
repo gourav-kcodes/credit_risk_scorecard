@@ -1,4 +1,3 @@
--- 01_default_rate_by_age_bracket.sql
 -- Question: How does default rate vary across age groups?
 -- Uses a CTE to bucket applicants, then aggregates.
 

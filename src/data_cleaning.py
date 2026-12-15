@@ -1,6 +1,4 @@
 """
-data_cleaning.py
------------------
 Cleans the raw "Give Me Some Credit" loan-applicant dataset.
 
 Known data-quality issues in this dataset:
@@ -87,7 +85,7 @@ def clean(df: pd.DataFrame) -> pd.DataFrame:
     df["dependents"] = df["dependents"].fillna(0)
 
     # 6. Cap extreme outliers in ratio columns at the 99.5th percentile
-    #    rather than removing rows — these are typically caused by a
+    #    rather than removing rows these are typically caused by a
     #    near-zero income denominator, and the rows still carry a valid
     #    default label that's useful at the capped value.
     for col in ["revolving_utilization", "debt_ratio"]:

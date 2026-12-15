@@ -1,13 +1,10 @@
 """
-modeling.py
-------------
-Trains two models on the cleaned credit data and compares them the way a
-bank risk team actually would:
+Trains two models on the cleaned credit data and compares them :
 
 1. Logistic Regression on WOE-transformed features -- the industry-
    standard interpretable "scorecard" model. Coefficients on WOE values
    are directly convertible to point scores, and the model is fully
-   auditable, which matters in a regulated lending context.
+   auditable.
 
 2. XGBoost on raw (non-WOE) features -- a stronger black-box benchmark,
    to quantify exactly how much predictive power is being traded away

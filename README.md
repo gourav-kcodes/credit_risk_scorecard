@@ -18,7 +18,7 @@ loan applicants.
 
 ## Dataset
 
-[**"Give Me Some Credit"**](https://www.kaggle.com/c/GiveMeSomeCredit) —
+[**"Give Me Some Credit"**](https://www.kaggle.com/c/GiveMeSomeCredit) -
 a 2011 Kaggle competition dataset of 150,000 anonymized loan applicants,
 labeled with whether they experienced serious delinquency (90+ days past
 due) within two years. 10 features covering credit utilization, age,

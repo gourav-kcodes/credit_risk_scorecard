@@ -186,8 +186,7 @@ A formal model validation note (MRM-style, 5 pages) is in `reports/model_validat
   models how risk drifts over time.
 - **Imputation choices are debatable**: median-by-group imputation for
   missing income is a reasonable default, a
-  more rigorous approach would compare several imputation strategies'
-  effect on model performance.
+  more rigorous approach would compare several imputation strategies.
 - **Sentinel-value capping is a judgment call**: treating 96/98 as
   "high but real" rather than dropping those ~270 rows assumes they're
   an export artifact rather than genuine extreme values; this can't be

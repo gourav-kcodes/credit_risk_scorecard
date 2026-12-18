@@ -84,10 +84,10 @@ the one impossible age value - everything else was repaired and kept).
 
 ## 2. SQL analysis (`sql/`)
 
-Five queries answer real portfolio-risk questions before any model is
+Five queries answer before any model is
 trained, using CTEs and window functions (`NTILE`, `RANK`):
 
-- **Age**: default rate falls from **11.9%** (18-29) to **2.3%** (70+) —
+- **Age**: default rate falls from **11.9%** (18-29) to **2.3%** (70+) -
   more than 5x difference across the age range.
 - **Income**: bottom income quintile defaults at **9.5%** vs. **4.6%**
   for the top quintile.
